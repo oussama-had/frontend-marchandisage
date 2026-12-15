@@ -24,8 +24,8 @@ L'application permet de gérer les utilisateurs, les rôles, les magasins, les m
 - Mise en place de l'authentification (`store Pinia authStore.js, formulaires LoginView.vue et RegisterView.vue`) ainsi que de la protection des routes selon les rôles (`router/index.js`).
  
 ### Salim Sidani
--Développement des services et des interfaces CRUD paginées pour les produits (`avec validation du code UPC et photo`) et le matériel (`ProduitsView.vue, MaterielsView.vue`).
-Réalisation des pages d'administration CRUD pour les rôles et les utilisateurs (`RolesView.vue, UtilisateursView.vue`), ainsi que la mise à jour finale du README.md.
+- Développement des services et des interfaces CRUD paginées pour les produits (`avec validation du code UPC et photo`) et le matériel (`ProduitsView.vue, MaterielsView.vue`).
+- Réalisation des pages d'administration CRUD pour les rôles et les utilisateurs (`RolesView.vue, UtilisateursView.vue`), ainsi que la mise à jour finale du README.md.
 ### Islam Moussaoui
 - Création du composant réutilisable de pagination (`Pagination.vue`) et développement du service et de l'interface CRUD paginée des magasins (`MagasinsView.vue`).
 - Implémentation du service API et de l'interface CRUD des murs d'exposition avec téléversement d'images via FormData (`MursView.vue`).

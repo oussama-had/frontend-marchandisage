@@ -138,6 +138,7 @@ onMounted(() => chargerDonnees());
       <div v-for="mur in murs" :key="mur.id" class="col-md-6 col-lg-4">
         <div class="card h-100 shadow-sm">
           <img
+            crossorigin="anonymous"
             :src="mur.photo ? `${uploadsUrl}/${mur.photo}` : 'https://placehold.co/600x350?text=Sans+Photo'"
             class="card-img-top"
             style="height: 200px; object-fit: cover"

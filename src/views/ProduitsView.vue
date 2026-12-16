@@ -166,6 +166,7 @@ onMounted(() => chargerDonnees());
           <tr v-for="produit in produits" :key="produit.id">
             <td>
               <img
+                crossorigin="anonymous"
                 :src="produit.photo ? `${uploadsUrl}/${produit.photo}` : 'https://placehold.co/60x60?text=Img'"
                 width="50"
                 height="50"
